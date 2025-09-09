@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOOK CLOUD</title>
+  <link rel="icon" href="lib.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: rgb(252, 248, 248);
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgb(0, 204, 255);
+      padding: 15px 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+    header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+    nav a:hover {
+      color: #007BFF;
+    }
+    .search-box input {
+      padding: 7px 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 180px;
+    }
+
+    
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: url("lib ani.jpg") center/cover no-repeat;
+      color: black;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.1rem;
+    }
+
+    
+    section {
+      padding: 50px 20px;
+    }
+    .content-sections {
+      background: url("final book.png") no-repeat center center;
+      background-size: cover;
+      background-attachment: fixed;
+      color: black;
+    }
+
+    
+    #about p, #contact p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    
+    .login-box {
+      max-width: 400px;
+      margin: auto;
+      background: #fdf5e6;
+      padding: 25px;
+      border: 1px solid black;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .login-box input {
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border: 1px solid black;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: #007BFF;
+      color: white;
+      border-radius: 5px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .login-box button:hover {
+      background: #0056b3;
+    }
+
+    
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+    .category-card {
+      background: #fdf5e6;
+      padding: 20px;
+      border: 1px solid black;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .category-card:hover {
+      transform: translateY(-5px);
+    }
+    .category-card img {
+      width: 80%;
+      max-width: 120px;
+      margin-bottom: 10px;
+    }
+
+    
+    footer {
+      background: #449eff;
+      color: black;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    
+    @media (max-width: 1024px) {
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        width: 100%;
+        justify-content: center;
+      }
+      .search-box {
+        margin-top: 10px;
+        width: 100%;
+      }
+      .search-box input {
+        width: 100%;
+      }
+      .hero {
+        padding: 60px 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 1.7rem; }
+      .hero p { font-size: 0.95rem; }
+      nav a { font-size: 0.9rem; }
+      .login-box { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">BOOK CLOUD 📖</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#login">Login</a>
+      <a href="#categories">Categories</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search books...">
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Discover BOOK CLOUD</h1>
+    <p>Read, learn, and explore stories from various categories.</p>
+  </section>
+
+  <div class="content-sections">
+    <section id="about">
+      <h2>About Us</h2>
+      <p>BOOK CLOUD is an online platform designed to bring readers a diverse collection of digital books across multiple categories, including Kids, Comics, Comedy, Action, Social, and more. Our mission is to make reading more engaging and accessible by combining modern design with a wide variety of genres.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: support@bookcloud.com</p>
+      <p>Phone: +91 9825146320</p>
+      <p>Address: 123, Book Street, Reading City</p>
+    </section>
+
+    <section id="login">
+      <h2>Login</h2>
+      <div class="login-box">
+        <input type="text" placeholder="Username or Email">
+        <input type="password" placeholder="Password">
+        <button onclick="alert('Logged In! Redirecting to Home...')">Login</button>
+      </div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="category-card">
+        <img src="kids.jpg" alt="Kids">
+        <h3>Kids</h3>
+      </div>
+      <div class="category-card">
+        <img src="comic.png" alt="Comic">
+        <h3>Comic</h3>
+      </div>
+      <div class="category-card">
+        <img src="comdey.jpg" alt="Comedy">
+        <h3>Comedy</h3>
+      </div>
+      <div class="category-card">
+        <img src="adults.jpg" alt="Adults">
+        <h3>Action</h3>
+      </div>
+      <div class="category-card">
+        <img src="social.jpg" alt="Social">
+        <h3>Social</h3>
+      </div>
+      <div class="category-card">
+        <img src="history.jpg" alt="History">
+        <h3>History</h3>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 BOOK CLOUD. All Rights Reserved.</p>
+    <p>
+      <a href="#about">About Us</a> |
+      <a href="#contact">Contact</a> |
+      <a href="#help">Help</a>
+    </p>
+  </footer>
+</body>
+</html>
+
+
+
